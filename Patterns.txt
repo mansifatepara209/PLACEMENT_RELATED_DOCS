@@ -1,0 +1,39 @@
+1. implement a pattern
+	1
+	1 2
+	1 2 3
+	1 2 3 4
+	1 2 3 4 5
+
+2. implement a pattern
+		
+	*
+      * * *
+    * * * * *
+
+3. implement a pattern
+
+	1
+	2  3
+	4  5  6
+	7  8  9  10
+        11 12 13 14 15
+
+4. implement a pattern
+
+	* * * *
+	*     *
+	*     *
+	* * * *
+
+5. find the sum of 1+(1+2)+(1+2+3)+...(1+2+3+...+n)
+
+6. power without using multiplication and power operator.
+
+7. find largest element in array.
+
+8. find smallest element in array.
+
+9. search for an element in array.
+
+10. reverse an array elements.

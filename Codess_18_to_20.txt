@@ -1,0 +1,21 @@
+17. find the sum of series 1 - 2 + 3- 4 + 5 - 6....+-n
+
+18. check if number is Armstrong.
+	(logic ==> sum of cubes of digits = original number)
+
+19. find reverse order of a number and check palindrome.
+
+20. pattern
+	1
+	0 1
+	1 0 1
+	0 1 0 1
+
+21. check if a number is strong number
+	(logic ==> sum of factorial of digits = original number)
+
+
+
+
+baki che aatla programs..!!
+18,19,20,21
